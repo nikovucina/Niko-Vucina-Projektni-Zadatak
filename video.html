@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Video</title>
+  <link rel="stylesheet" href="stil.css">
+
+  <style>
+    nav {
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav li {
+      display: inline-block;
+    }
+
+    nav a {
+      text-decoration: line-through;
+      color: #ff3700;
+      background: #d1ccd9;
+      padding: 8px 10px;
+      border-radius: 150px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 4px 6px rgba(36, 24, 56, 0.5);
+    }
+
+    nav a:hover {
+      background: #6000ff;
+      transform: translateY(-2px);
+    }
+
+    video {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(36, 24, 56, 0.5);
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="omeni.html">O meni</a></li>
+      <li><a href="video.html">Video</a></li>
+      <li><a href="vjezbe.html">Vježbe</a></li>
+    </ul>
+  </nav>
+
+  <div class="okvir">
+    <h2>The Funny Man of Snow (雪地里的滑稽人物)</h2>
+
+    <video controls>
+      <source src="projekti/the funny man of snow (2).mp4" type="video/mp4">
+      Vaš preglednik ne podržava video tag.
+    </video>
+
+    <p style="text-align: justify;">
+      Video je napravljen u Premieru, u početku videa se pojavljuje kinemagraf jedino što ga smanjeni bitrate od originalnog videa malo "sakriva". U videu su također prisutni fade in/out efekti, transformacije oblika, položaja i rotacije. U videu se također pojavljuje tekst, statičan i dinamičan s istim prethodno spomenutim efektima. Dodao sam glazbu koju sam našao na internetu.<br>(段视频是用 Premiere 制作的，开头有一个动态照片，只是由于原视频比特率降低，所以不太容易看出来。视频还包含淡入淡出效果、形状变换、位置和旋转等功能。此外，视频中还包含静态和动态文字，并应用了上述相同的效果。音乐是我在网上找到的。)
+    </p>
+  </div>
+
+</body>
+</html>
